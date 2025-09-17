@@ -1,0 +1,13 @@
+{
+  "stats": {
+    "start_time": "2025-09-17T17:36:06.194076+00:00",
+    "processing_seconds": 6.86,
+    "total_tweets_scanned": 10,
+    "total_users_seen": 10,
+    "total_users_meeting_followers": 0,
+    "total_users_meeting_all_filters": 0,
+    "end_time": "2025-09-17T17:36:13.051517+00:00",
+    "total_candidates": 8
+  },
+  "results": []
+}
